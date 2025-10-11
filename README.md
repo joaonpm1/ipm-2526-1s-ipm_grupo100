@@ -3,6 +3,6 @@
 # group-template
 Template do Repositório de Grupo
 
-* Aluno1: Nome1
-* Aluno2: Nome2
-* Aluno3: Nome3
+* Aluno1: Pedro Miguel de Abreu Argainha a104351 PedroArgainha
+* Aluno2: João Nuno Pereira Machado a104084 joaonpm1
+* Aluno3: Filipe Teixeira Viana A104361 ftviana
