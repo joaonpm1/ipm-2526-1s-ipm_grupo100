@@ -6,3 +6,5 @@ Template do Repositório de Grupo
 * Aluno1: Pedro Miguel de Abreu Argainha | A104351 | PedroArgainha
 * Aluno2: João Nuno Pereira Machado | A104084 | joaonpm1
 * Aluno3: Filipe Teixeira Viana | A104361 | ftviana
+
+Figma Link: https://www.figma.com/design/iW7tuc2ury2NIoddpngJdd/Prot%C3%B3tipo?node-id=0-1&t=MPw9iuRX6PGhHKfA-1
