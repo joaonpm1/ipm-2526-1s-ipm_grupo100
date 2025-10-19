@@ -3,6 +3,6 @@
 # group-template
 Template do Repositório de Grupo
 
-* Aluno1: Pedro Miguel de Abreu Argainha a104351 PedroArgainha
-* Aluno2: João Nuno Pereira Machado a104084 joaonpm1
-* Aluno3: Filipe Teixeira Viana A104361 ftviana
+* Aluno1: Pedro Miguel de Abreu Argainha | A104351 | PedroArgainha
+* Aluno2: João Nuno Pereira Machado | A104084 | joaonpm1
+* Aluno3: Filipe Teixeira Viana | A104361 | ftviana
