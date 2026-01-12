@@ -46,7 +46,7 @@ npm install
 3. Build the database from CSV files:
 
 ```sh
-python build_jsondb.py
+python build_jsondb.py db
 ```
 
 ## Running the Application
