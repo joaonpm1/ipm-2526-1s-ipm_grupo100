@@ -1,0 +1,60 @@
+/* 
+  Estilos globais da aplicação InsideView.
+  
+  Este ficheiro contém:
+  - Reset CSS básico
+  - Variáveis CSS globais (cores, border-radius)
+  - Configuração de scrollbar oculta
+  - Estilos base do body
+*/
+
+/* ===========================================
+   GLOBAL STYLES
+   =========================================== */
+
+/* RESET */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* VARIABLES */
+:root {
+  --card-bg: white;
+  --text-primary: black;
+  --text-secondary: grey;
+  --accent-red: #ff5a5f;
+  --border-radius: 16px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body,
+div,
+main {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: linen;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
